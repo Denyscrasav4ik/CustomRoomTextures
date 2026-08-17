@@ -9,7 +9,7 @@ using System.Reflection;
 
 namespace CustomRoomTextures
 {
-    [BepInPlugin("denyscrasav4ik.thedumbfactory.customroomtextures", "Custom Room Textures", "1.0.0")]
+    [BepInPlugin("denyscrasav4ik.thedumbfactory.customroomtextures", "Custom Room Textures", "1.1.0")]
     [BepInDependency("mtm101.rulerp.bbplus.baldidevapi", BepInDependency.DependencyFlags.SoftDependency)]
     public class TexturePlugin : BaseUnityPlugin
     {
